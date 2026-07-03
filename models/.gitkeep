@@ -1,0 +1,11 @@
+# Place model checkpoints here. See README.md for required models.
+# Example structure:
+# models/
+#   Qwen2.5-7B-Instruct/
+#   llama-2-7b-chat-hf/
+#   dpr-question_encoder-single-nq-base/
+#   checkpoints/
+#     CWQ/qwen_meta/
+#     CWQ/llama2-7b-epoch5/
+#     WQSP/Qwen-meta/
+#     WQSP/llama2-7b-epoch100/

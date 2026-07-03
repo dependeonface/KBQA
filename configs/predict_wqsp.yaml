@@ -1,0 +1,23 @@
+dataset: wqsp
+
+data:
+  test_data: data/WQSP/test_data_entries.json
+  map_data: data/WQSP/WQSP_test_extracted.json
+  namedict: data/shared/namedict.json
+  domain_dict: data/ontology/domain_dict
+
+models:
+  dpr_encoder: models/dpr-question_encoder-single-nq-base
+  actor:
+    model_name_or_path: models/Qwen2.5-7B-Instruct
+    template: qwen
+    adapter_name_or_path: models/checkpoints/WQSP/Qwen-meta
+    num_beams: 8
+  reflect:
+    model_name_or_path: models/llama-2-7b-chat-hf
+    template: llama2
+    adapter_name_or_path: models/checkpoints/WQSP/llama2-7b-epoch100
+    num_beams: 3
+
+output:
+  path: outputs/generated_logical_form/WQSP_meta_beam83_qwen_top40_reflect_prob.json
